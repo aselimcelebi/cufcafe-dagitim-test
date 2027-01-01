@@ -1,20 +1,20 @@
 {
   "v": 1,
   "kanal": "test",
-  "surum": "1.3.28",
+  "surum": "1.3.29",
   "paket_tipi": "dosya",
-  "indir_url": "https://github.com/aselimcelebi/cufcafe-dagitim-test/releases/download/v1.3.28/CufCafePro-Update-1.3.28.zip",
-  "sha256": "998f1920482de6c03348ee3f4468020d70796dcfe9071b5f861074cd77349051",
-  "dosya_boyut": 10868923,
-  "baslik": "CufCafe Pro 1.3.28",
-  "notlar": "Panel baştan yenilendi, açılışta canlı salon var. Client artık sağda bir çubuk, müşteri Windows masaüstünü kullanır. Para hesaplarındaki hatalar düzeldi. Güncellemeden önce masaları kapat, siparişleri tahsil et. Önce sunucuyu, sonra masaları güncelle.",
+  "indir_url": "https://github.com/aselimcelebi/cufcafe-dagitim-test/releases/download/v1.3.29/CufCafePro-Update-1.3.29.zip",
+  "sha256": "0cbbe014bf10f86a6725a8409483fca58c71ba05de7112b1c3ae9cf485c1f6e7",
+  "dosya_boyut": 10677866,
+  "baslik": "1.3.29: yeni salon, hızlı araç çubuğu, mesaj panosu",
+  "notlar": "Yeni salon: 3D görünüm kalktı. Her masa bir kart, kartın ışığı kalan süre. Boş kartı yana çekince süre açılır, kartı başka masaya bırakınca oturum taşınır.\nSalonun üstünde tek dokunuşla açılan hızlı araç çubuğu, altında canlı işlem kaydı ve mesaj panosu var.\nKasa bölümüne açık büfe satışı eklendi.\nAyarlar'daki her düğme tek tek denendi, çalışmayan ya da yanlış çalışanlar düzeltildi.\nPara: Sabit fiyatlı kampanya ek kol ücretini de sayar. Bakiye yetmeyince seçiliyse bonus gerçekten harcanır. 1 saatlik parası olan üye tam 1 saat oynar. Oturum kapanınca puan kendiliğinden yazılır.\nKapanış: Yalnızca Bilgisayarları kapat açık olsa da üye ve süresiz oturumlar kapanış saatinde biter, ücret sabaha kadar işlemez.\nMüşteri ekranı: Süre uyarısı yalnızca ayarladığın dakikada, bir kez çıkar. Site filtresi artık ilgisiz pencereleri kapatmaz.\nYedekleme, güncelleme, üye aktarımı ve uzak masaüstü sağlamlaştırıldı. Masaüstü programının kendi düzeltmeleri tam kurulumla gelir.\nGüncellemeden önce masaları kapat ve bekleyen siparişleri tahsil et. Önce sunucuyu, sonra masaları güncelle. Disksiz kafede client'ı imajda bir kez güncelle.",
   "zorunlu": false,
-  "yayin_tarihi": "2026-12-31T16:49:10.241Z",
+  "yayin_tarihi": "2027-01-01T13:37:44.383Z",
   "client": {
-    "surum": "1.3.28",
-    "indir_url": "https://github.com/aselimcelebi/cufcafe-dagitim-test/releases/download/v1.3.28/CufCafe-Client-Setup-1.3.28.exe",
-    "sha256": "3769ee56318e16505e76f530d1c725f2c8aea85783485d08829e873aa6c72891",
-    "dosya_boyut": 83302446
+    "surum": "1.3.29",
+    "indir_url": "https://github.com/aselimcelebi/cufcafe-dagitim-test/releases/download/v1.3.29/CufCafe-Client-Setup-1.3.29.exe",
+    "sha256": "3b7c10a4369564c59346e08a3c7aeab5bd8f5346d02e31cd9586a598e6ceebe1",
+    "dosya_boyut": 83304624
   },
-  "imza": "ukevX3oxDHzHwLWe5gBhl24+h1F+GTbS21QMZyy2qlOj+YLMO4a3xgf735w9Gow/Wvua/OlaLomjKntaNXg7CA=="
+  "imza": "mTFUAscTFAusdzNrIBsG50ZBCqjamurhW1wb/kR6Q/z4fa/Mslh38ZcDftb3aw1oZEm3DExqdUftU8V92UGkAg=="
 }
